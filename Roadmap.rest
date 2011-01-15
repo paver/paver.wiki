@@ -1,0 +1,11 @@
+Those are major features we'd like to have. If You are interested in working on any of those, just send message to mailing list and we'll write You here.
+
+ * Better virtualenv integration (support for local virtualenv with system binary; 
+ * python 3 support
+ * distutils2 compatibility / support / features
+ * Preferred way to write a "task plugins" (reusable tasks, where to put them a list them, as in "use paver as a frontend for django")
+ * More/better filesystem utilities (things like <FileSet> or <FilterChain> in Ant)
+ * Less built-in magic / remove setuptools "default" integration (probably move it away as "task plugin")
+ * Better commandline options/argument support (arguments and dependency handling, optparse/argparse, ...)
+ * Think about better bootstrapping / documentation / minimal distribution (inspiration: waf)'
+
