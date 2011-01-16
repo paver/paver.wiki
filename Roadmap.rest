@@ -1,4 +1,4 @@
-Those are major features we'd like to have. If You are interested in working on any of those, just send message to mailing list and we'll write You here.
+Those are major features we'd like to have. If You are interested in working on any of those, just send a message to mailing list and we'll write You here.
 
 * Better virtualenv integration (support for local virtualenv with system binary; 
 * python 3 support
